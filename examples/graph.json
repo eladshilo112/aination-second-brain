@@ -1,0 +1,29 @@
+{
+  "nodes": [
+    {
+      "id": "catalog",
+      "label": "Catalog / קטלוג"
+    },
+    {
+      "id": "cover",
+      "label": "Amber cover / כריכה בצבע ענבר"
+    }
+  ],
+  "sources": [
+    {
+      "id": "c1",
+      "locator": "Dropbox/C1.md#Design",
+      "revision": "1",
+      "status": "approved",
+      "approval": "C1.md#Review, editor, revision 1"
+    }
+  ],
+  "edges": [
+    {
+      "from": "catalog",
+      "verb": "uses",
+      "to": "cover",
+      "source": "c1"
+    }
+  ]
+}
